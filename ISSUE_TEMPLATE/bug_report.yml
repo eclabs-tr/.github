@@ -1,0 +1,16 @@
+name: Bug report
+description: Something does not work as expected
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Steps to reproduce, expected and actual result. Do not include passwords, tokens or customer data.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Environment
+      description: URL or app version, device and browser
