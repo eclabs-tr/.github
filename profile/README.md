@@ -39,4 +39,4 @@ TypeScript · React · Next.js · Swift / SwiftUI · Kotlin · Python · Java ·
 
 - Website: [eclabs.tr](https://eclabs.tr)
 - Email: [github@eclabs.tr](mailto:github@eclabs.tr)
-- Security reports: see our [security policy](https://github.com/eclabsgt/.github/blob/main/SECURITY.md)
+- Security reports: see our [security policy](https://github.com/eclabs-tr/.github/blob/main/SECURITY.md)
